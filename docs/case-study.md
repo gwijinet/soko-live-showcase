@@ -35,3 +35,20 @@ Data is cached, and providers have different publication schedules. Map location
 The public website demonstrates information filtering with fictional records. It does not reproduce the original data ingestion engine or live map. The original repository remains private. No customer data, internal configuration, source code or proprietary algorithms are included here.
 
 [Request a supervised walkthrough](mailto:cyrilarthur0@gmail.com).
+
+## v2.0 engineering milestone — 5 December 2026
+
+The private development branch introduces statistical intelligence, country comparisons, provider diagnostics, temporal filtering, defensive rendering and structured reporting.
+
+| Area | Evidence |
+|---|---|
+| Data quality | Required fields, geographic completeness, duplicate identifiers and source-reference validation |
+| Statistics | Category distributions, freshness classes, country coverage and same-year inflation comparisons |
+| Operations | Provider request outcomes, partial failure and record-count reconciliation |
+| Reporting | Versioned JSON API and reproducible CSV/JSON exports |
+| Security | Defensive rendering, source-link validation and spreadsheet formula-injection mitigation |
+
+The matching CI run succeeded. The project's engineering record documents 63 passing regression tests, successful compilation, and a browser CSV/JSON consistency check using a real public-data snapshot on 5 December. That snapshot contained 12 observations and 7 of 8 country observations (87.5% coverage); these are historical validation results, not current operating metrics.
+
+Country averages are unweighted comparisons, not official regional inflation estimates. Structural validation does not establish factual accuracy. Missing hazard records do not establish safety. The v2.0 feature branch and protected preview are not a claim of a merged production release. Full browser compatibility, accessibility and independent security evaluation remain outside the verified scope.
+
