@@ -18,3 +18,13 @@ Use synthetic or authorized information only. No company records are requested f
 Data is cached, and providers have different publication schedules. Map locations reflect source precision. Soko Live is not a real-time emergency warning service. No verified commercial outcomes are claimed.
 
 [Request a walkthrough](mailto:cyrilarthur0@gmail.com).
+
+## v2.0 supervised evaluation topics
+
+- Compare historical observations and forecasts by date, source and category.
+- Explain country coverage, same-year inflation comparisons and their limitations.
+- Inspect provider request diagnostics, including unavailable and valid empty responses.
+- Demonstrate versioned JSON and CSV exports from the same snapshot.
+- Discuss regression tests and defensive rendering/export controls.
+
+The engineering record reports 63 passing tests and verified browser CSV/JSON consistency on 5 December 2026. The matching CI run succeeded. The public interactive sample remains a separate fictional illustration; it does not run the private v2.0 data engine.
