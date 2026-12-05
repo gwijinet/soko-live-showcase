@@ -1,6 +1,6 @@
-# Soko Live
+# Soko Live v2.0
 
-**East Africa market and food-security information platform** · ZAVIREQ
+**East African public-data intelligence, statistical analysis and geospatial reporting** · ZAVIREQ
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Documentation%20only-176b60)](NOTICE.md)
 
@@ -15,7 +15,21 @@ An independent geographic information platform that brings public economic indic
 | Source and freshness context | Distinguishing historical observations and forecasts |
 | Data reliability | Designing for unavailable and incomplete data |
 
-**Technology:** Next.js · JavaScript · REST APIs · Leaflet
+**Technology:** Next.js · React · JavaScript · Node.js · REST APIs · Leaflet · OpenStreetMap
+
+## Soko Live v2.0 — ZAVIREQ Professional Intelligence Platform
+
+**Development milestone: 5 December 2026.** The latest private feature branch expands the original trust map into an analytical workspace for East African public data.
+
+- Statistical distributions, structural data quality, freshness and geographic completeness.
+- Country coverage and same-year inflation comparisons, with explicit limitations on unweighted averages.
+- Provider operational diagnostics, partial failures and unavailable-versus-empty distinctions.
+- Interactive geographic and timestamp-based filtering with source references.
+- Versioned JSON API and consistent CSV/JSON snapshot reporting, with defensive rendering and spreadsheet export controls.
+
+**Development evidence:** 63 automated regression tests passed; the matching GitHub CI run succeeded; production compilation and local browser CSV/JSON download consistency were documented as successful. The matching Vercel preview is ready and protected. The main branch has not yet been updated to v2.0.
+
+These are specific development checks, not guarantees of future availability, comprehensive security or commercial readiness.
 
 ## Explore the project
 
